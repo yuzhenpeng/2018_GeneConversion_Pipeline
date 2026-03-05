@@ -1,0 +1,4 @@
+species	gene_id	transcript_id	chrom	strand	score	identity	in_frame	start_codon_ok	stop_codon_ok	internal_stop	translated_stop	frameshift_hint	qc_pass
+Python_bivittatus	HUMAN|GENE1	mp_tr_0001	chr5	+	512.50	86.40	True	True	True	False	True	False	True
+Python_bivittatus	HUMAN|GENE2	mp_tr_0002	chr2	-	401.10	74.20	True	True	False	False	False	False	False
+Chelonia_mydas	HUMAN|GENE1	mp_tr_0010	scaffold11	+	498.30	83.90	True	True	True	False	True	False	True
