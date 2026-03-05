@@ -1,0 +1,4 @@
+# species	genome_fasta
+Anolis_carolinensis	/data/genomes/Anolis_carolinensis.fa
+Python_bivittatus	/data/genomes/Python_bivittatus.fa
+Chelonia_mydas	/data/genomes/Chelonia_mydas.fa
